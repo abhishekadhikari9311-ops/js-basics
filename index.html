@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS BASIC TUTORIAL</title>
+</head>
+<body>
+    <p id="p">hello this is abhi kumar from digital nepal!!!!</p>
+    <img src="images/car.jpg" alt="car" id="i" width="240" height="240">
+   <br>
+  <button type="button" onclick="document.getElementById('p').innerHTML='<h1>hello abhi.com</h1>'">click me!!! to change html content</button><br>
+  <button type="button" onclick="document.getElementById('i').src='images/car1.jpg'">change html attribute values!!</button><br>
+  <button type="button" onclick="hide()">HIDE HTML ELEMENT</button><br>
+    <button type="button" onclick="show()">SHOW HTML ELEMENT</button><br>
+<button type="button" onclick="changeSize(400,300)">change size</button><br>
+ <script>
+
+function changeSize(chWidth ,chHeight) {
+  document.getElementById('i').style.width=chWidth+"px"
+document.getElementById('i').style.height=chHeight+"px"
+}
+function hide() {
+   document.getElementById('i').style.display="none" 
+}
+function show() {
+    document.getElementById('i').style.display="inline"
+}
+ </script>
+</body>
+</html>
